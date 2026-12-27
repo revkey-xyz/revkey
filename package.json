@@ -1,0 +1,39 @@
+{
+  "name": "revkey",
+  "license": "MIT",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "node scripts/start.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "NODE_OPTIONS=--conditions=react-server tsx --test src/lib/*.test.ts src/lib/*/*.test.ts",
+    "lists": "node scripts/build-lists.mjs",
+    "assets": "node scripts/make-assets.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "server-only": "^0.0.1",
+    "three": "^0.180.0",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.180.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "sharp": "^0.35.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "semver@7": "^7.8.6",
+    "sharp": "$sharp"
+  }
+}
