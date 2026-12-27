@@ -1,7 +1,7 @@
 // Single place to change the project's identity. Everything on the site reads from here.
 // To publish the token address, replace the value of CA. Anything that is not 0x + 40 hex reads as "not launched".
 
-const CA: string = "TBA";
+const CA: string = "0xa5e789bb7f611c9e5f624761602d453b1d6f29b5";
 
 /** True once the domain serves this site. While false, every page asks search engines not to index it. */
 export const DOMAIN_LIVE = true;

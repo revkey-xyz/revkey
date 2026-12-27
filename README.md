@@ -102,7 +102,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$REVKEY is the REVKEY token on Robinhood Chain. Contract address: announced on https://revkey.xyz at launch. It has no promised value. Token features (real-time alerts, watching several wallets, API quota) are a Concept; scanning and revoking stay free without it.
+$REVKEY is the REVKEY token on Robinhood Chain. Contract address: `0xa5e789bb7f611c9e5f624761602d453b1d6f29b5`, launched on Pons on 27 December 2026 and shown on https://revkey.xyz/token. Any other address is not ours. It has no promised value. Token features (real-time alerts, watching several wallets, API quota) are a Concept; scanning and revoking stay free without it.
 
 ## Deploy your own
 
