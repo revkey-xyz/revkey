@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.next-*/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+e2e.json
