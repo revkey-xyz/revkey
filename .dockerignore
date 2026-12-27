@@ -1,0 +1,13 @@
+.git
+**/node_modules
+**/.next
+**/.next-*
+**/.env*
+**/*.pem
+**/*.key
+**/*.tsbuildinfo
+**/.DS_Store
+e2e.json
+Dockerfile
+.dockerignore
+*.md
